@@ -1,0 +1,46 @@
+Measurement Database location:
+G:\Python\Latency_Control\Latency_Results\latency_results.db
+
+Latency Dashboard location:
+G:\Python\Latency_Control\Latency_Results\latency_dashboard.py
+
+Latency Website:
+https://latency-dashboard-mbwefloipfrnog4kwptwd7.streamlit.app
+
+================================================================
+
+Credentials:
+
+GitHub Account:
+   Username: lightpacket7@gmail.com
+   Password: Z@qqaz$$2
+
+Streamlit Server:
+URL: https://share.streamlit.io
+Login via GitHub: 
+   Username: lightpacket7@gmail.com
+   Password: Z@qqaz$$2
+
+Associated Gmail Account:
+   Username: lightpacket7@gmail.com
+   Password: Z@qqaz$$
+
+================================================================
+
+How to update database and display it on the latency website:
+1)Run any latency script (e.g. G66Latency_PL2000T_rel2)
+3)Open Remote Desktop Connection: 
+   Computer: 172.16.10.13
+   User name: PL\alpha_2
+   Password: Z@qqaz$$
+2)Go to G:\Python\Latency_Control\Latency_Results
+3)Open CMD on that folder
+4)write:
+     git add .
+     git commit -m "Update"
+     git push
+5)Go to 
+
+
+
+
